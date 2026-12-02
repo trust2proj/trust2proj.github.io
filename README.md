@@ -35,9 +35,11 @@ We are developing a formal specification following the design-by-contract princi
 
 ### 2026
 
-- *[Formal Verification of a Memory Allocator for Rust Hypervisors: From Verified to Deployable Code with Functional Equivalence Guarantees](https://github.com/shenghaoyuan/shenghaoyuan.github.io/blob/master/publications/OOPSLA2026.pdf)*, by Liu Jun, Liu Jingxuan, Shenghao Yuan, David Sanan, Chen Kang, Cao Donggang and Yongwang Zhao. Formal Methods in Computer-Aided Design 2026(FMCAD26), to appear.
+- *[A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust](https://shenghaoyuan.github.io/publications.html#jsa-2026)*, by Jian Cheng, Zhibin Yang, Shenghao Yuan, Yuxuan Hou, Hao Liu, and Jean-Pierre Talpin. Journal of Systems Architecture, accepted, to appear. [Code](https://github.com/OpenSourceVerif/AADL2Rust/tree/paper-final).
 
-- *[Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications](https://github.com/shenghaoyuan/shenghaoyuan.github.io/blob/master/publications/OOPSLA2026.pdf)*, by Shenghao Yuan, Yazhou Tang, Tianci Cao, Frédéric Besson, Jean-Pierre Talpin, Mingshuai Chen. OOPSLA26, to appear.
+- *[Formal Verification of a Memory Allocator for Rust Hypervisors: From Verified to Deployable Code with Functional Equivalence Guarantees](https://github.com/shenghaoyuan/shenghaoyuan.github.io/blob/master/publications/2026-OOPSLA.pdf)*, by Liu Jun, Liu Jingxuan, Shenghao Yuan, David Sanan, Chen Kang, Cao Donggang and Yongwang Zhao. Formal Methods in Computer-Aided Design 2026(FMCAD26), to appear.
+
+- *[Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications](https://github.com/shenghaoyuan/shenghaoyuan.github.io/blob/master/publications/2026-OOPSLA.pdf)*, by Shenghao Yuan, Yazhou Tang, Tianci Cao, Frédéric Besson, Jean-Pierre Talpin, Mingshuai Chen. OOPSLA26, to appear.
 
 - *[A RISC-V JIT Backend for Solana eBPF: Enabling Multi-Architecture Deployment of Blockchain Virtual Machines](https://bcra-conf.seedsbit.com/program)*, by Jun Liu, Jiayi Lu, Shenghao Yuan, David Sanan, Yongwang Zhao. International Conference on Blockchain Research and Applications (BCRA 2026) (published in the Journal of Blockchain: Research and Applications).
 
@@ -66,6 +68,16 @@ Following the MIT license, the source code of TRust<sup>2</sup> is available at 
 _Note: some projects within TRust<sup>2</sup> are initially developed in private repositories. They will be made publicly available once the corresponding submissions or declarations have been accepted/completed_
 
 ## Documentation
+
+## Sponsors
+
+<!-- Official logo: https://github.com/zulip/zulip/blob/main/static/images/logo/zulip-icon-circle.svg -->
+<a href="https://zulip.com/">
+  <img src="assets/images/zulip-icon-circle.svg" alt="Zulip" width="64" height="64">
+</a>
+
+We thank [Zulip](https://zulip.com/) for sponsoring free Zulip Cloud Standard hosting for the TRust<sup>2</sup> community.
+
 
 ## Links
 
